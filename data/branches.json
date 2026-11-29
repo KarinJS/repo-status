@@ -152,6 +152,14 @@
     "protected": false
   },
   {
+    "name": "fix/pnpm-workspace-init",
+    "commit": {
+      "sha": "73b23980cb122de460ca53391a6d2f999bd053d9",
+      "url": "https://api.github.com/repos/KarinJS/Karin/commits/73b23980cb122de460ca53391a6d2f999bd053d9"
+    },
+    "protected": false
+  },
+  {
     "name": "fix-ffmpeg",
     "commit": {
       "sha": "5fcf7bcd1bc777fdee9aa0d8772c7d5da89b6664",
@@ -228,14 +236,6 @@
     "commit": {
       "sha": "9e1c61529b7c109bd77e82b5aeb3fe52a69a7e87",
       "url": "https://api.github.com/repos/KarinJS/Karin/commits/9e1c61529b7c109bd77e82b5aeb3fe52a69a7e87"
-    },
-    "protected": false
-  },
-  {
-    "name": "yusheng929-patch-1",
-    "commit": {
-      "sha": "a9e06bd9d703c13206b0db4b2eb353bbfb78c201",
-      "url": "https://api.github.com/repos/KarinJS/Karin/commits/a9e06bd9d703c13206b0db4b2eb353bbfb78c201"
     },
     "protected": false
   }
