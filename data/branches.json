@@ -64,6 +64,14 @@
     "protected": false
   },
   {
+    "name": "dependabot/npm_and_yarn/cross-spawn-7.1.2",
+    "commit": {
+      "sha": "12181f5d4386e58f9e75567a45d5b52bfbf8d22e",
+      "url": "https://api.github.com/repos/KarinJS/Karin/commits/12181f5d4386e58f9e75567a45d5b52bfbf8d22e"
+    },
+    "protected": false
+  },
+  {
     "name": "dependabot/npm_and_yarn/fast-uri-3.1.9",
     "commit": {
       "sha": "4f248b60d0b67dc2b92370934a04ecf31951b3ac",
@@ -228,14 +236,6 @@
     "commit": {
       "sha": "18be0239ef9f7b82aced3f631be1473cb67316ef",
       "url": "https://api.github.com/repos/KarinJS/Karin/commits/18be0239ef9f7b82aced3f631be1473cb67316ef"
-    },
-    "protected": false
-  },
-  {
-    "name": "ts",
-    "commit": {
-      "sha": "9e1c61529b7c109bd77e82b5aeb3fe52a69a7e87",
-      "url": "https://api.github.com/repos/KarinJS/Karin/commits/9e1c61529b7c109bd77e82b5aeb3fe52a69a7e87"
     },
     "protected": false
   }
