@@ -112,6 +112,14 @@
     "protected": false
   },
   {
+    "name": "dependabot/npm_and_yarn/terser-5.51.3",
+    "commit": {
+      "sha": "624f120e488ea80696fd2230706b31f8a171909d",
+      "url": "https://api.github.com/repos/KarinJS/Karin/commits/624f120e488ea80696fd2230706b31f8a171909d"
+    },
+    "protected": false
+  },
+  {
     "name": "dependabot/npm_and_yarn/vite-8.1.6",
     "commit": {
       "sha": "8632ac6a31d773766e2f3bb3543581c5c41ad9cb",
@@ -228,14 +236,6 @@
     "commit": {
       "sha": "f817269c26c220f102bfd0903ee1d22ba150d85b",
       "url": "https://api.github.com/repos/KarinJS/Karin/commits/f817269c26c220f102bfd0903ee1d22ba150d85b"
-    },
-    "protected": false
-  },
-  {
-    "name": "sj817-patch-1",
-    "commit": {
-      "sha": "18be0239ef9f7b82aced3f631be1473cb67316ef",
-      "url": "https://api.github.com/repos/KarinJS/Karin/commits/18be0239ef9f7b82aced3f631be1473cb67316ef"
     },
     "protected": false
   }

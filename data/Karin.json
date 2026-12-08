@@ -67,7 +67,7 @@
   "deployments_url": "https://api.github.com/repos/KarinJS/Karin/deployments",
   "created_at": "2024-03-06T11:44:00Z",
   "updated_at": "2026-11-29T01:03:14Z",
-  "pushed_at": "2026-12-06T07:00:21Z",
+  "pushed_at": "2026-12-08T23:25:00Z",
   "git_url": "git://github.com/KarinJS/Karin.git",
   "ssh_url": "git@github.com:KarinJS/Karin.git",
   "clone_url": "https://github.com/KarinJS/Karin.git",
@@ -87,7 +87,7 @@
   "mirror_url": null,
   "archived": false,
   "disabled": false,
-  "open_issues_count": 9,
+  "open_issues_count": 10,
   "license": {
     "key": "mit",
     "name": "MIT License",
@@ -105,7 +105,7 @@
   ],
   "visibility": "public",
   "forks": 21,
-  "open_issues": 9,
+  "open_issues": 10,
   "watchers": 197,
   "default_branch": "main",
   "permissions": {
