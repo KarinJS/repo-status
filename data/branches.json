@@ -128,6 +128,14 @@
     "protected": false
   },
   {
+    "name": "dependabot/npm_and_yarn/ws-8.23.0",
+    "commit": {
+      "sha": "1c8b20c30d1b5cab0e1a72a1fda267519f83cf52",
+      "url": "https://api.github.com/repos/KarinJS/Karin/commits/1c8b20c30d1b5cab0e1a72a1fda267519f83cf52"
+    },
+    "protected": false
+  },
+  {
     "name": "dependabot/npm_and_yarn/zod-4.6.6",
     "commit": {
       "sha": "16205146aeec9e835efe830b0dd3d4708e638f6e",
@@ -228,14 +236,6 @@
     "commit": {
       "sha": "096d55d6d86123f507c9cf8398de9fa0b7abb77d",
       "url": "https://api.github.com/repos/KarinJS/Karin/commits/096d55d6d86123f507c9cf8398de9fa0b7abb77d"
-    },
-    "protected": false
-  },
-  {
-    "name": "refactor-plugins",
-    "commit": {
-      "sha": "f817269c26c220f102bfd0903ee1d22ba150d85b",
-      "url": "https://api.github.com/repos/KarinJS/Karin/commits/f817269c26c220f102bfd0903ee1d22ba150d85b"
     },
     "protected": false
   }
