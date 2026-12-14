@@ -64,6 +64,14 @@
     "protected": false
   },
   {
+    "name": "dependabot/npm_and_yarn/baseline-browser-mapping-2.11.44",
+    "commit": {
+      "sha": "8014b155c42f1025796861ac910d39458710287f",
+      "url": "https://api.github.com/repos/KarinJS/Karin/commits/8014b155c42f1025796861ac910d39458710287f"
+    },
+    "protected": false
+  },
+  {
     "name": "dependabot/npm_and_yarn/cross-spawn-7.1.2",
     "commit": {
       "sha": "12181f5d4386e58f9e75567a45d5b52bfbf8d22e",
@@ -80,10 +88,18 @@
     "protected": false
   },
   {
-    "name": "dependabot/npm_and_yarn/follow-redirects-1.16.1",
+    "name": "dependabot/npm_and_yarn/follow-redirects-1.16.3",
     "commit": {
-      "sha": "af27a06b2e87d184eb263a9f9281cab419e15cae",
-      "url": "https://api.github.com/repos/KarinJS/Karin/commits/af27a06b2e87d184eb263a9f9281cab419e15cae"
+      "sha": "4cb2fc18f3835206c2a715ca7e00bbe0c32c7f39",
+      "url": "https://api.github.com/repos/KarinJS/Karin/commits/4cb2fc18f3835206c2a715ca7e00bbe0c32c7f39"
+    },
+    "protected": false
+  },
+  {
+    "name": "dependabot/npm_and_yarn/js-yaml-4.3.3",
+    "commit": {
+      "sha": "c9877c6ca41bedc56a7304ddcf9c274dfdb061d3",
+      "url": "https://api.github.com/repos/KarinJS/Karin/commits/c9877c6ca41bedc56a7304ddcf9c274dfdb061d3"
     },
     "protected": false
   },
@@ -96,10 +112,26 @@
     "protected": false
   },
   {
+    "name": "dependabot/npm_and_yarn/packages/web/axios-1.20.0",
+    "commit": {
+      "sha": "074d42e7bb6c0f86de54b9f90103ffe7ebb3bbae",
+      "url": "https://api.github.com/repos/KarinJS/Karin/commits/074d42e7bb6c0f86de54b9f90103ffe7ebb3bbae"
+    },
+    "protected": false
+  },
+  {
     "name": "dependabot/npm_and_yarn/packages/web/vite-8.1.6",
     "commit": {
       "sha": "8ad2a250ac0fb748645a559b80782b2adb1ad189",
       "url": "https://api.github.com/repos/KarinJS/Karin/commits/8ad2a250ac0fb748645a559b80782b2adb1ad189"
+    },
+    "protected": false
+  },
+  {
+    "name": "dependabot/npm_and_yarn/source-map-js-1.3.0",
+    "commit": {
+      "sha": "7dc447d08e45eb2809907d6352411f83bf31ba23",
+      "url": "https://api.github.com/repos/KarinJS/Karin/commits/7dc447d08e45eb2809907d6352411f83bf31ba23"
     },
     "protected": false
   },
@@ -176,14 +208,6 @@
     "protected": false
   },
   {
-    "name": "fix/pnpm-workspace-init",
-    "commit": {
-      "sha": "c2cb0b06099ca3c2afd4823fcf787e4f71cb1b03",
-      "url": "https://api.github.com/repos/KarinJS/Karin/commits/c2cb0b06099ca3c2afd4823fcf787e4f71cb1b03"
-    },
-    "protected": false
-  },
-  {
     "name": "fix-ffmpeg",
     "commit": {
       "sha": "5fcf7bcd1bc777fdee9aa0d8772c7d5da89b6664",
@@ -210,33 +234,9 @@
   {
     "name": "main",
     "commit": {
-      "sha": "2141ebab590acb10876f314948538ce7b191311a",
-      "url": "https://api.github.com/repos/KarinJS/Karin/commits/2141ebab590acb10876f314948538ce7b191311a"
+      "sha": "8c87cbc6d73016ca1fa5feb7847f94b01c067457",
+      "url": "https://api.github.com/repos/KarinJS/Karin/commits/8c87cbc6d73016ca1fa5feb7847f94b01c067457"
     },
     "protected": true
-  },
-  {
-    "name": "main-backup",
-    "commit": {
-      "sha": "2a551ef5302c6df31050e9c8763944786c397340",
-      "url": "https://api.github.com/repos/KarinJS/Karin/commits/2a551ef5302c6df31050e9c8763944786c397340"
-    },
-    "protected": false
-  },
-  {
-    "name": "patch-1",
-    "commit": {
-      "sha": "dfde81c543705c1d9a89cb775e06fa52a5401867",
-      "url": "https://api.github.com/repos/KarinJS/Karin/commits/dfde81c543705c1d9a89cb775e06fa52a5401867"
-    },
-    "protected": false
-  },
-  {
-    "name": "refactor-onebot",
-    "commit": {
-      "sha": "096d55d6d86123f507c9cf8398de9fa0b7abb77d",
-      "url": "https://api.github.com/repos/KarinJS/Karin/commits/096d55d6d86123f507c9cf8398de9fa0b7abb77d"
-    },
-    "protected": false
   }
 ]

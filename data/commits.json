@@ -1,5 +1,87 @@
 [
   {
+    "sha": "8c87cbc6d73016ca1fa5feb7847f94b01c067457",
+    "node_id": "C_kwDOLcebn9oAKDhjODdjYmM2ZDczMDE2Y2ExZmE1ZmViNzg0N2Y5NGIwMWMwNjc0NTc",
+    "commit": {
+      "author": {
+        "name": "炫炫",
+        "email": "112480306+ikenxuan@users.noreply.github.com",
+        "date": "2026-12-14T08:56:38Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-14T08:56:38Z"
+      },
+      "message": "fix: initialize Karin in pnpm workspace packages (#692)\n\n* fix: initialize Karin in pnpm workspace packages\n\n* fix: load environment after workspace initialization\n\n* fix: harden workspace init and update TS template\n\n* fix: address review findings for workspace initialization\n\n* chore: keep unrelated package metadata unchanged\n\n* fix: preserve workspace settings and read errors\n\n* fix: preserve global pnpm engine settings",
+      "tree": {
+        "sha": "bdb555de262aac48fd4841799bcacb02e7c4a326",
+        "url": "https://api.github.com/repos/KarinJS/Karin/git/trees/bdb555de262aac48fd4841799bcacb02e7c4a326"
+      },
+      "url": "https://api.github.com/repos/KarinJS/Karin/git/commits/8c87cbc6d73016ca1fa5feb7847f94b01c067457",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrH69GCRC1aQ7uu5UhlAAA1GUQAHyMg4hdhAn+hRekpzMBULFP\n/qB7Oq5GAlTvcM8YQ8JbWTFEGiEppqhQkPTp9H8kq082MqLE0ktULf7wEPptwHTs\njwBDxMAY2ZkOKzD7yvY1KOo+LirdwzZNCJy8QRLwpNE2HDTciehfj04JWGSP2aM8\ng+BXEsz7N0+jxb8LasOLAglVJMrHHY3woZ4taPmIeyP00I3iy3yV9b6UVY22345o\nP1eytqr9a8wyKhuc9G90Ohz3Kh4LbUtEppr6bDwI6pWoc15qEY/wpX9dQmjDAdoq\n8nQEsbYo+u5a9MGi8rfXM3cnZm0xkZIffyqhqonCRwVutm/zehrT3Vb1wncxzaAs\nCpGeHiFDMYuhl7ZSdiH7s/OV4LTcUMJqtHYeiND4IRtzsu9DMu7W587kT44v4AuE\nTcLbcPiDyygycWANsAki6fyrq/X/yLnSPAMzwOqSwJo6j5BYZFv0YeC0hFRCYpqv\neIVCreULKdgzkf7L0+s587WYWcTAo+x7Cdvv6IyqvNQmwJf18wKxTUuN+z3ScLHb\n45XbiYGO/wsSUImV5kyXIthbnsYQ+m27sFJYPoofyr5M8k5csxVqM0XRFzfHOexZ\nGrCYDHhwn24nZvfaDokbFjOkbE76X7Xl0MWsAHbOvS+Q2Njl5AgVXTDW7XCHDS/c\nHIU2H1dquhT6akV75HOF\n=UJ5h\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree bdb555de262aac48fd4841799bcacb02e7c4a326\nparent 2141ebab590acb10876f314948538ce7b191311a\nauthor 炫炫 <112480306+ikenxuan@users.noreply.github.com> 1797238598 +0800\ncommitter GitHub <noreply@github.com> 1797238598 +0800\n\nfix: initialize Karin in pnpm workspace packages (#692)\n\n* fix: initialize Karin in pnpm workspace packages\n\n* fix: load environment after workspace initialization\n\n* fix: harden workspace init and update TS template\n\n* fix: address review findings for workspace initialization\n\n* chore: keep unrelated package metadata unchanged\n\n* fix: preserve workspace settings and read errors\n\n* fix: preserve global pnpm engine settings",
+        "verified_at": "2026-12-14T08:56:38Z"
+      }
+    },
+    "url": "https://api.github.com/repos/KarinJS/Karin/commits/8c87cbc6d73016ca1fa5feb7847f94b01c067457",
+    "html_url": "https://github.com/KarinJS/Karin/commit/8c87cbc6d73016ca1fa5feb7847f94b01c067457",
+    "comments_url": "https://api.github.com/repos/KarinJS/Karin/commits/8c87cbc6d73016ca1fa5feb7847f94b01c067457/comments",
+    "author": {
+      "login": "ikenxuan",
+      "id": 112480306,
+      "node_id": "U_kgDOBrRQMg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/112480306?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/ikenxuan",
+      "html_url": "https://github.com/ikenxuan",
+      "followers_url": "https://api.github.com/users/ikenxuan/followers",
+      "following_url": "https://api.github.com/users/ikenxuan/following{/other_user}",
+      "gists_url": "https://api.github.com/users/ikenxuan/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/ikenxuan/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/ikenxuan/subscriptions",
+      "organizations_url": "https://api.github.com/users/ikenxuan/orgs",
+      "repos_url": "https://api.github.com/users/ikenxuan/repos",
+      "events_url": "https://api.github.com/users/ikenxuan/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/ikenxuan/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "2141ebab590acb10876f314948538ce7b191311a",
+        "url": "https://api.github.com/repos/KarinJS/Karin/commits/2141ebab590acb10876f314948538ce7b191311a",
+        "html_url": "https://github.com/KarinJS/Karin/commit/2141ebab590acb10876f314948538ce7b191311a"
+      }
+    ]
+  },
+  {
     "sha": "2141ebab590acb10876f314948538ce7b191311a",
     "node_id": "C_kwDOLcebn9oAKDIxNDFlYmFiNTkwYWNiMTA4NzZmMzE0OTQ4NTM4Y2U3YjE5MTMxMWE",
     "commit": {
@@ -2374,88 +2456,6 @@
         "sha": "87f1184e6c005e6dbe5283180b5a256378066967",
         "url": "https://api.github.com/repos/KarinJS/Karin/commits/87f1184e6c005e6dbe5283180b5a256378066967",
         "html_url": "https://github.com/KarinJS/Karin/commit/87f1184e6c005e6dbe5283180b5a256378066967"
-      }
-    ]
-  },
-  {
-    "sha": "87f1184e6c005e6dbe5283180b5a256378066967",
-    "node_id": "C_kwDOLcebn9oAKDg3ZjExODRlNmMwMDVlNmRiZTUyODMxODBiNWEyNTYzNzgwNjY5Njc",
-    "commit": {
-      "author": {
-        "name": "Copilot",
-        "email": "198982749+Copilot@users.noreply.github.com",
-        "date": "2026-04-01T13:58:10Z"
-      },
-      "committer": {
-        "name": "GitHub",
-        "email": "noreply@github.com",
-        "date": "2026-04-01T13:58:10Z"
-      },
-      "message": "fix: getRkey returns undefined due to missing backward compatibility (#639)\n\n* Initial plan\n\n* fix: getRkey returns undefined due to incorrect result.rkeys access\n\nNC's get_rkey API returns the array directly, not wrapped in {rkeys: [...]}.\nUpdate response type and return result directly instead of result.rkeys.\n\nAgent-Logs-Url: https://github.com/KarinJS/Karin/sessions/6b38a5f8-df8c-4850-8748-d81b25ba5d67\n\nCo-authored-by: sj817 <74231782+sj817@users.noreply.github.com>\n\n* fix: add backward compatibility for getRkey response format\n\nHandle both old {rkeys: [...]} format and new NC array-direct format\nby dynamically checking with Array.isArray() at runtime.\n\nAgent-Logs-Url: https://github.com/KarinJS/Karin/sessions/48097dea-521a-4691-b174-ed811aede7fd\n\nCo-authored-by: sj817 <74231782+sj817@users.noreply.github.com>\n\n---------\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: sj817 <74231782+sj817@users.noreply.github.com>",
-      "tree": {
-        "sha": "3020435fbd4658a1c28363454c24e4a114fdc1f9",
-        "url": "https://api.github.com/repos/KarinJS/Karin/git/trees/3020435fbd4658a1c28363454c24e4a114fdc1f9"
-      },
-      "url": "https://api.github.com/repos/KarinJS/Karin/git/commits/87f1184e6c005e6dbe5283180b5a256378066967",
-      "comment_count": 0,
-      "verification": {
-        "verified": true,
-        "reason": "valid",
-        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJpzSRyCRC1aQ7uu5UhlAAASKMQADd3XinavNMYQYgU7LSXt9U7\nlHbM9F7Atxw6NwGt9Z5j5YZlB+TOdlW3G38PK5bZVGElwasR0bJHTNPTZl0vyIbp\n+Eb78h4yhIOMkrzE2ZjxcZ7sFvsrRgF3s9GZ+ptBlnWSt6nlGCwSYysDXfZK/X9Q\n0V2mmeYWjsi1GY/Nb59Nv8YYshmM2pV2ffqz2wfQfalv8dJbwt3RqvTKMMoExah6\noAMY3smyMtdawqUjyXrtdsJ4vAtHqHUC4i68GkcTHQ3MDkUrs1xsUPoaCJhWxVsH\nrMH/QsEHZCBad0oFQK6BmTKw89Ft5AvQ/OK8Ca9tZb3F6z8B8PLm3T5R1K/T+lzk\nFUs3Dz5jN8ItSfvz7FUyoXxL0aCHrLTUK4m2av77tcsCGbNuVRyuXU1+Y0gP5wMg\n0DMHuNji0Khb6Lw4k4yGHzhptN0znSWEaSH5l0sBr33YL1NhMzM4U2Bj0mT5xJ+H\nQwB+LF2/uDhA8+TOXFyMhEvlFECA+X/6wPbzyp22Ok/Jt/tP3ajuKeahYQJlX4Gr\nzXtOS2ADhsOS8rP1JnMX9A16V7E1z6bIETw3/519Ad6MHHfMrmzmdU7bALoI8Od7\nJFK3yWMMUHIxKrYyhjKE85k0yVTMxsSy8m1RkhxEGxeSqQc2ysRDTBBgTSGFg9XG\ndp/PigE1AKIjdwMLz5D4\n=0g/R\n-----END PGP SIGNATURE-----\n",
-        "payload": "tree 3020435fbd4658a1c28363454c24e4a114fdc1f9\nparent 55754bb1009e1f97a82be68d468707b24c315d15\nauthor Copilot <198982749+Copilot@users.noreply.github.com> 1775051890 +0800\ncommitter GitHub <noreply@github.com> 1775051890 +0800\n\nfix: getRkey returns undefined due to missing backward compatibility (#639)\n\n* Initial plan\n\n* fix: getRkey returns undefined due to incorrect result.rkeys access\n\nNC's get_rkey API returns the array directly, not wrapped in {rkeys: [...]}.\nUpdate response type and return result directly instead of result.rkeys.\n\nAgent-Logs-Url: https://github.com/KarinJS/Karin/sessions/6b38a5f8-df8c-4850-8748-d81b25ba5d67\n\nCo-authored-by: sj817 <74231782+sj817@users.noreply.github.com>\n\n* fix: add backward compatibility for getRkey response format\n\nHandle both old {rkeys: [...]} format and new NC array-direct format\nby dynamically checking with Array.isArray() at runtime.\n\nAgent-Logs-Url: https://github.com/KarinJS/Karin/sessions/48097dea-521a-4691-b174-ed811aede7fd\n\nCo-authored-by: sj817 <74231782+sj817@users.noreply.github.com>\n\n---------\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: sj817 <74231782+sj817@users.noreply.github.com>",
-        "verified_at": "2026-04-01T13:58:10Z"
-      }
-    },
-    "url": "https://api.github.com/repos/KarinJS/Karin/commits/87f1184e6c005e6dbe5283180b5a256378066967",
-    "html_url": "https://github.com/KarinJS/Karin/commit/87f1184e6c005e6dbe5283180b5a256378066967",
-    "comments_url": "https://api.github.com/repos/KarinJS/Karin/commits/87f1184e6c005e6dbe5283180b5a256378066967/comments",
-    "author": {
-      "login": "Copilot",
-      "id": 198982749,
-      "node_id": "BOT_kgDOC9w8XQ",
-      "avatar_url": "https://avatars.githubusercontent.com/in/1143301?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/Copilot",
-      "html_url": "https://github.com/apps/copilot-swe-agent",
-      "followers_url": "https://api.github.com/users/Copilot/followers",
-      "following_url": "https://api.github.com/users/Copilot/following{/other_user}",
-      "gists_url": "https://api.github.com/users/Copilot/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/Copilot/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/Copilot/subscriptions",
-      "organizations_url": "https://api.github.com/users/Copilot/orgs",
-      "repos_url": "https://api.github.com/users/Copilot/repos",
-      "events_url": "https://api.github.com/users/Copilot/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/Copilot/received_events",
-      "type": "Bot",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "committer": {
-      "login": "web-flow",
-      "id": 19864447,
-      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
-      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/web-flow",
-      "html_url": "https://github.com/web-flow",
-      "followers_url": "https://api.github.com/users/web-flow/followers",
-      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
-      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
-      "organizations_url": "https://api.github.com/users/web-flow/orgs",
-      "repos_url": "https://api.github.com/users/web-flow/repos",
-      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/web-flow/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "parents": [
-      {
-        "sha": "55754bb1009e1f97a82be68d468707b24c315d15",
-        "url": "https://api.github.com/repos/KarinJS/Karin/commits/55754bb1009e1f97a82be68d468707b24c315d15",
-        "html_url": "https://github.com/KarinJS/Karin/commit/55754bb1009e1f97a82be68d468707b24c315d15"
       }
     ]
   }
