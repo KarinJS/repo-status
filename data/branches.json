@@ -120,10 +120,10 @@
     "protected": false
   },
   {
-    "name": "dependabot/npm_and_yarn/packages/web/vite-8.1.6",
+    "name": "dependabot/npm_and_yarn/packages/web/vite-8.1.7",
     "commit": {
-      "sha": "8ad2a250ac0fb748645a559b80782b2adb1ad189",
-      "url": "https://api.github.com/repos/KarinJS/Karin/commits/8ad2a250ac0fb748645a559b80782b2adb1ad189"
+      "sha": "1e4e03f71d0236901c9ed6c70c482bbb6951cbba",
+      "url": "https://api.github.com/repos/KarinJS/Karin/commits/1e4e03f71d0236901c9ed6c70c482bbb6951cbba"
     },
     "protected": false
   },
@@ -152,10 +152,10 @@
     "protected": false
   },
   {
-    "name": "dependabot/npm_and_yarn/vite-8.1.6",
+    "name": "dependabot/npm_and_yarn/vite-8.1.7",
     "commit": {
-      "sha": "8632ac6a31d773766e2f3bb3543581c5c41ad9cb",
-      "url": "https://api.github.com/repos/KarinJS/Karin/commits/8632ac6a31d773766e2f3bb3543581c5c41ad9cb"
+      "sha": "a2b780b4617da597bc7d98594464a12232fcb14d",
+      "url": "https://api.github.com/repos/KarinJS/Karin/commits/a2b780b4617da597bc7d98594464a12232fcb14d"
     },
     "protected": false
   },
